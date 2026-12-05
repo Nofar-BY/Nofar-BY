@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Nofar 👋
 
-<!--
-**Nofar-BY/Nofar-BY** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Business systems & AI implementation** - I turn real business processes into working systems: automations, AI agents and no-code / low-code apps.
 
-Here are some ideas to get you started:
+Over 15 years of experience in marketing, operations and real estate. Currently studying Digital Solutions & AI Systems Implementation for Businesses at John Bryce.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+- Map business processes and write system specs
+- Build automations and AI agents (n8n, OpenRouter)
+- Build no-code / low-code apps (Base44, Airtable)
+- Manage AI-assisted development (Claude, Claude Code) and run QA
+
+## Projects
+
+### 🦷 CleanCare - booking system for independent dental hygienists
+🔧 In progress (course final project)
+
+Booking site, database, automations and an AI chat agent that checks available slots, books appointments, and escalates to a human with a Telegram alert.
+
+**Stack:** Base44 · Airtable · n8n · OpenRouter · Telegram
+**My role:** spec, process design, decisions, managing development with AI tools, QA
+
+### 📅 Calendar Link Generator - internal tool for a real estate office
+✅ Live
+
+A small web tool that turns a client meeting into one "add to calendar" link (ICS for Apple devices, Google Calendar for others), sent to clients in WhatsApp messages.
+
+**Stack:** HTML / CSS / JavaScript · GitHub · Netlify · Claude Code
+**My role:** spec, design decisions, managing development with Claude Code, deployment, testing on Android and iPhone
+
+## Tools
+n8n · Airtable · Base44 · Claude / Claude Code · GitHub · Netlify · Shopify · Wix
