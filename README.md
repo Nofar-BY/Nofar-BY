@@ -13,7 +13,7 @@ Over 15 years of experience in marketing, operations and real estate. Currently 
 ## Projects
 
 ### 🦷 CleanCare - booking system for independent dental hygienists
-🔧 In progress (course final project)
+✅ Completed (course final project) · [Case study](https://github.com/Nofar-BY/cleancare-showcase) · [Live demo](https://clean-smile-book.base44.app)
 
 Booking site, database, automations and an AI chat agent that checks available slots, books appointments, and escalates to a human with a Telegram alert.
 
