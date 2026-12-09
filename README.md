@@ -2,7 +2,7 @@
 
 **Business systems & AI implementation** - I turn real business processes into working systems: automations, AI agents and no-code / low-code apps.
 
-Over 15 years of experience in marketing, operations and real estate. Currently studying Digital Solutions & AI Systems Implementation for Businesses at John Bryce.
+Over 17 years of experience in marketing, operations and real estate. Currently studying Digital Solutions & AI Systems Implementation for Businesses at John Bryce.
 
 My focus is on understanding business needs, designing practical solutions, and helping people adopt technology that makes their work easier.
 
