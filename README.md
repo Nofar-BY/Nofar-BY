@@ -4,11 +4,13 @@
 
 Over 15 years of experience in marketing, operations and real estate. Currently studying Digital Solutions & AI Systems Implementation for Businesses at John Bryce.
 
+My focus is on understanding business needs, designing practical solutions, and helping people adopt technology that makes their work easier.
+
 ## What I do
 - Map business processes and write system specs
 - Build automations and AI agents (n8n, OpenRouter)
 - Build no-code / low-code apps (Base44, Airtable)
-- Manage AI-assisted development (Claude, Claude Code) and run QA
+- Lead AI-assisted development (Claude, Claude Code) and run QA
 
 ## Projects
 
