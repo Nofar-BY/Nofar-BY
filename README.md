@@ -30,5 +30,13 @@ A small web tool that turns a client meeting into one "add to calendar" link (IC
 **Stack:** HTML / CSS / JavaScript · GitHub · Netlify · Claude Code
 **My role:** spec, design decisions, managing development with Claude Code, deployment, testing on Android and iPhone
 
+### 🥙 Jerusalem Food Quest - interactive birthday experience
+✅ Completed (personal project) · [Case study](https://github.com/Nofar-BY/jerusalem-food-quest)
+
+A comic-style mobile web app that guided a birthday group through a food quest in Mahane Yehuda market: a game at every stop, a route that changes with the group's choices, and a timed secret side quest.
+
+**Stack:** Base44 (React, Tailwind CSS) · Base44 database and backend functions · ChatGPT (image generation)
+**My role:** concept, flow and UX design, art direction, spec, managing development with AI tools, testing
+
 ## Tools
 n8n · Airtable · Base44 · Claude / Claude Code · GitHub · Netlify · Shopify · Wix
